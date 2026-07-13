@@ -1,0 +1,6 @@
+west-commands:
+  - file: west_commands/fast_rebuild.py
+    commands:
+      - name: fast-rebuild
+        class: FastRebuild
+        help: rebuild only what a Kconfig value change affects
